@@ -1,0 +1,154 @@
+{
+  "name": "08b_smalldata_dense",
+  "config": {
+    "vocab_size": 50304,
+    "block_size": 256,
+    "n_layer": 4,
+    "n_head": 4,
+    "d_model": 256,
+    "d_ff": 512,
+    "use_moe": false,
+    "d_ff_expert": 256,
+    "num_routed": 8,
+    "top_k": 2,
+    "num_shared": 0,
+    "balance_mode": "switch_aux",
+    "aux_alpha": 0.01,
+    "z_alpha": 0.001,
+    "capacity_factor": null,
+    "routing_mode": "token",
+    "bias_gamma": 0.001,
+    "unbalanced_init_expert0": false,
+    "force_single_expert": false
+  },
+  "accounting": {
+    "total_params": 15501568,
+    "active_params": 15501568,
+    "active_ffn_params_per_layer": 393216,
+    "active_fwd_flops_per_token": 31003136,
+    "train_flops_per_step": 761933070336
+  },
+  "history": [
+    {
+      "step": 1,
+      "active_flops_cum": 761933070336,
+      "train_loss": 10.599273681640625,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 10.532669830322266,
+      "grad_norm": 14.341453552246094,
+      "tok_per_sec": 10785.44985940045,
+      "lr": 1e-05
+    },
+    {
+      "step": 100,
+      "active_flops_cum": 76193307033600,
+      "train_loss": 4.05336856842041,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 4.200384330749512,
+      "grad_norm": 0.965488612651825,
+      "tok_per_sec": 11143.32834030501,
+      "lr": 0.001
+    },
+    {
+      "step": 200,
+      "active_flops_cum": 152386614067200,
+      "train_loss": 3.073276996612549,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.3835267186164857,
+      "grad_norm": 0.8575202226638794,
+      "tok_per_sec": 9163.100846159881,
+      "lr": 0.0009733963460294015
+    },
+    {
+      "step": 300,
+      "active_flops_cum": 228579921100800,
+      "train_loss": 2.670328378677368,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.227307105064392,
+      "grad_norm": 0.924203634262085,
+      "tok_per_sec": 10980.775466284507,
+      "lr": 0.0008957275856170856
+    },
+    {
+      "step": 400,
+      "active_flops_cum": 304773228134400,
+      "train_loss": 2.3937883377075195,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.1421153426170347,
+      "grad_norm": 0.9508431553840637,
+      "tok_per_sec": 9257.102809425049,
+      "lr": 0.0007763589759836059
+    },
+    {
+      "step": 500,
+      "active_flops_cum": 380966535168000,
+      "train_loss": 2.145695209503174,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.197553265094757,
+      "grad_norm": 1.059492826461792,
+      "tok_per_sec": 9204.083817874285,
+      "lr": 0.0006296881331438126
+    },
+    {
+      "step": 600,
+      "active_flops_cum": 457159842201600,
+      "train_loss": 1.7460744380950928,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.3138270378112793,
+      "grad_norm": 1.1805284023284912,
+      "tok_per_sec": 9446.150255582892,
+      "lr": 0.00047340572537528543
+    },
+    {
+      "step": 700,
+      "active_flops_cum": 533353149235200,
+      "train_loss": 1.786779761314392,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.371682906150818,
+      "grad_norm": 1.2687182426452637,
+      "tok_per_sec": 9712.285400761793,
+      "lr": 0.0003263617175376001
+    },
+    {
+      "step": 800,
+      "active_flops_cum": 609546456268800,
+      "train_loss": 1.4289183616638184,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.61300014257431,
+      "grad_norm": 1.3368741273880005,
+      "tok_per_sec": 9410.30948118529,
+      "lr": 0.00020629178711441113
+    },
+    {
+      "step": 900,
+      "active_flops_cum": 685739763302400,
+      "train_loss": 1.478595495223999,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.8933783173561096,
+      "grad_norm": 1.3509892225265503,
+      "tok_per_sec": 9415.656885784152,
+      "lr": 0.00012767813975819982
+    },
+    {
+      "step": 1000,
+      "active_flops_cum": 761933070336000,
+      "train_loss": 1.2830047607421875,
+      "aux_loss": 0.0,
+      "z_loss": 0.0,
+      "val_loss": 3.9531219363212586,
+      "grad_norm": 1.2739698886871338,
+      "tok_per_sec": 9196.337540609158,
+      "lr": 0.00010000274155399433
+    }
+  ]
+}
